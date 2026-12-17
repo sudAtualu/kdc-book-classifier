@@ -1,0 +1,9 @@
+# 실험 노트북(notebooks/)용 패키지. 파이썬 패키지·테스트는 pyproject.toml 참고
+numpy
+pandas
+scikit-learn>=1.3
+matplotlib
+joblib
+requests
+openpyxl
+tensorflow>=2.15   # Keras 1D CNN 비교용 (CONFIG["RUN_KERAS"] = False 로 끄면 불필요)

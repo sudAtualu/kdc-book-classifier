@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kdc-book-classifier"
+version = "0.1.0"
+description = "제목·저자·출판사로 한국십진분류(KDC) 대분류를 추천하는 사서 검토 보조 모델"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn>=1.3",
+    "joblib",
+    "openpyxl",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+demo = ["gradio>=5"]
+
+[project.scripts]
+kdc-train = "kdc_classifier.train:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

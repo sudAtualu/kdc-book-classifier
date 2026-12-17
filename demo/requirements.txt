@@ -1,0 +1,6 @@
+# 데모 실행용 (저장소 루트에서: pip install -e ".[demo]" 로도 설치 가능)
+scikit-learn==1.9.1   # demo/kdc_model.joblib 을 만든 버전
+numpy
+pandas
+joblib
+gradio>=5
